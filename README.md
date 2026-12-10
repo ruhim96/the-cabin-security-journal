@@ -1,4 +1,4 @@
-![Cabin Security Journal](./banner.jpg)
+![Cabin Security Journal](./banner.png)
 
 # 🌲 The Cabin Security Journal
 *Welcome. A curated collection of vulnerability assessments, automation workflows, and executive risk reports from the field.*
