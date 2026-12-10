@@ -1,4 +1,4 @@
-![Cabin Security Journal Banner](https://placehold.co/1200x400/2d5016/ffffff?text=The+Cabin+Security+Journal)
+![Cabin Security Journal](./banner.jpg)
 
 # 🌲 The Cabin Security Journal
 *Welcome. A curated collection of vulnerability assessments, automation workflows, and executive risk reports from the field.*
