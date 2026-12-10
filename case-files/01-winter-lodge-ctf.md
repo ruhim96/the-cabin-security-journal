@@ -24,5 +24,6 @@ find . -exec /bin/sh -p \; -quit
 - Removed unnecessary SUID bits: `chmod u-s /path/to/find`
 - Enforced the principle of least privilege and updated system hardening documentation.
 </details>
+
 ---
 *📂 [Return to Main Journal](../README.md)*
